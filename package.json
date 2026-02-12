@@ -1,0 +1,17 @@
+{
+  "name": "restaurantbookingsystem",
+  "version": "1.0.0",
+  "description": "Restaurant Booking System",
+  "license": "ISC",
+  "author": "Abbas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "http-status-codes": "^2.3.0",
+    "nodemon": "^3.1.11",
+    "winston": "^3.19.0"
+  }
+}
